@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Style3.css">
+</head>
+<body>
+    <h2 style="text-align: center;"> Sign Up Form </h2>
+    <hr>
+    <form action="/action.php" method="post">
+        <b> Fast Name: </b>
+        <input type="text" name="firstname" placeholder="First Name">
+        <b> Last Name: </b>
+        <input type="text" name="lastname" placeholder="Last Name"> <br><br>
+        <b> User Name: </b>
+        <input type="text" name="username" Placeholder="User Name">
+        <b> Password: </b>
+        <input type="password" name="pwd" placeholder="Password"> <br><br>
+        <b> Email: </b>
+        <input type="email" name="useremail" placeholder="User mail">
+        <br> <br>
+        <b> Date of Birth </b>
+        <input type="date" name="date of birth"> <br> <br>
+        <b> Choose Country </b>
+        <select name="Country">
+            <option value="Bangladesh"> Bangladeh </option>
+            <option value="India"> India </option>
+            <option value="Pakistan"> Pakistan </option>
+            <option value="Sri Langka"> Sri Langka </option>
+            <option value="USA"> USA </option>
+            <option value="UK"> UK </option>
+        </select> <br> <br>
+        <b> Gender </b>
+        <label for="id1">
+        <input type="radio" id="id1" name="sex" value="male"> Male
+        </label>
+        <label for="id2">
+        <input type="radio" id="id2" name="sex" value="famale"> Female 
+        </label> <br> <br>
+        <b> Religion </b>
+        <label for="rlgn1">
+        <input type="checkbox" id="rlgn1" name="religion" value="Muslim"> Muslim
+        </label>
+        <label for="rlgn2">
+        <input type="checkbox" id="rlgn2" name="religion" value="Hindu"> Hindu
+        </label>
+        <label for="rlgn3">
+        <input type="checkbox" id="rlgn3" name="religion" value="Christian"> Christian
+        </label>
+        <label for="rlgn4">
+        <input type="checkbox" id="rlgn4" name="religion" value="Buddha"> Buddha
+        </label> <br> <br>
+        <b> IT Experience </b>
+        <label for="Ex1">
+        <input type="checkbox" id="Ex1" name="Experience" value="Hardware Expert"> Hardware Expert </label>
+        <label for="Ex2">
+        <input type="checkbox" id="Ex2" name="Experience" value="Software Expert"> Software Expert </label>
+        <label for="Ex3">
+        <input type="checkbox" id="Ex3" name="Experience" value="Graphic Designer"> Graphic Designer </label>
+        <label for="Ex4">
+        <input type="checkbox" id="Ex4" name="Experience" value="Network Expert"> Network Expert </label> <br> <br>
+        <b> Select Department </b>
+        <select name="Department">
+            <option value="CSS"> CSE </option>
+            <option value="EEE"> EEE </option>
+            <option value="Power"> Power </option>
+            <option value="Pharmacy"> Pharmacy </option>
+        </select> <br> <br>
+        <textarea rows="20" cols="50" name="Comment" placeholder="Comment"></textarea> <br> <br>
+        <b> Choose Photo </b>
+        <input type="file" name="file">
+        <br> <br>
+        <input type="submit" value="submit">
+        <input type="reset" value="reset"> 
+    </form>
+</body>
+</html>

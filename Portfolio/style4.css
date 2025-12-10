@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+main {
+    width: 75%;
+    margin: 25px auto;
+    border: 1px solid #dddddd;
+    color: white;
+    display: grid;
+}
+.box1 {
+    background-color: #ff4575;
+}
+.box2 {
+    background-color: #2ef273;
+}
+.box3 {
+    background-color: #1e90ff;
+}
+.box4 {
+    background-color: #5352ed;
+}
+.box5 {
+    background-color: #2f3542;
+}
+.box6 {
+    background-color: #ffa502;
+}
+.box7 {
+    background-color: #00d2d3;
+}
